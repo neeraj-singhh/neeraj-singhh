@@ -1,27 +1,23 @@
-# 💫 About Me:
-B.Tech CSE @ Galgotias University | React · JavaScript · Python | Building real-world web apps
+# Neeraj Singh
 
+I'm a final-year B.Tech CSE student at Galgotias University, based in Delhi. I build web apps with React and Java and I'm looking for entry-level frontend and software engineering roles.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/neerajsinghhx) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/-neeraj) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/https://stackoverflow.com/users/32115858/neeraj-singh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:neerajsingh09042005@gmail.com) 
+## Selected projects
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=neeraj-singhh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=neeraj-singhh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=neeraj-singhh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### [EduPulse](https://github.com/neeraj-singhh/Student-Management-Analytics-Platform)
+A student administration dashboard that brings records and analytics together. Explore the [React and TypeScript frontend](https://github.com/neeraj-singhh/Student-Management-Analytics-Platform/tree/main/frontend) or the [Java and Spring Boot backend](https://github.com/neeraj-singhh/Student-Management-Analytics-Platform/tree/main/student-management).
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=neeraj-singhh&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+### [TechMates Consulting](https://github.com/neeraj-singhh/techmates.in)
+I built a responsive client website with HTML, CSS and JavaScript. Visitors can explore consulting services, request a quote and browse career opportunities. [Visit the website](https://www.techmates.in/index.html).
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### [Internship & Job Tracker](https://github.com/neeraj-singhh/internship-and-job-tracker)
+A web app for tracking applications, setting reminders and drafting cover letters in one place.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=neeraj-singhh&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### [AI Trip Planner](https://github.com/neeraj-singhh/AI_TRIP_PLANNER)
+A React and TypeScript travel planner that brings itinerary suggestions, flight pricing and weather information together.
 
----
-[![](https://visitcount.itsvg.in/api?id=neeraj-singhh&icon=0&color=0)](https://visitcount.itsvg.in)
+## Java practice
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+My [LeetCode solutions](https://github.com/neeraj-singhh/leetcode) are grouped by topic. For a progression through monotonic stacks, try [Next Greater Element I](https://github.com/neeraj-singhh/leetcode/tree/master/0496-next-greater-element-i), [Daily Temperatures](https://github.com/neeraj-singhh/leetcode/tree/master/0739-daily-temperatures) and [Largest Rectangle in Histogram](https://github.com/neeraj-singhh/leetcode/tree/master/0084-largest-rectangle-in-histogram).
+
+[LinkedIn](https://linkedin.com/in/-neeraj) · [Email](mailto:neerajsingh09042005@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/32115858/neeraj-singh)
